@@ -1,0 +1,32 @@
+IA_EXPLICACION.txt
+
+1. Arquitectura y Tecnologías
+Esta aplicación "TaskManager Pro" sigue la arquitectura MVVM (Model-View-ViewModel) recomendada por Google para el desarrollo moderno en Android.
+- UI: Jetpack Compose para una interfaz declarativa y reactiva.
+- Navegación: Navigation Compose para gestionar el flujo entre pantallas.
+- Backend: Firebase Authentication para el manejo de usuarios y Cloud Firestore para la base de datos en tiempo real.
+- Inyección de Dependencias: Se utiliza ViewModel estándar con viewModelScope para corrutinas.
+
+2. Estructura del Proyecto
+El código se organiza en el paquete `com.example.laboratorio16.taskmanager`:
+- `model/`: Contiene `Task.kt`, la clase de datos que representa una tarea.
+- `repository/`:
+    - `AuthRepository.kt`: Maneja la comunicación con Firebase Auth (login, registro, logout).
+    - `TaskRepository.kt`: Maneja las operaciones CRUD con Firestore. Usa `snapshots()` para obtener actualizaciones en tiempo real.
+- `viewmodel/`:
+    - `AuthViewModel.kt`: Gestiona el estado de autenticación y expone el usuario actual a la UI.
+    - `TaskViewModel.kt`: Gestiona la lista de tareas y las operaciones (agregar, editar, eliminar). Expone un `StateFlow` de tareas.
+- `ui/`:
+    - `Navigation.kt`: Define el `NavHost` y las rutas (`login`, `register`, `task_list`, `task_detail`).
+    - `screens/`: Contiene las pantallas Composable (`LoginScreen`, `RegisterScreen`, `TaskListScreen`, `TaskScreen`).
+
+3. Funcionalidades Clave
+- Autenticación: Los usuarios pueden registrarse e iniciar sesión con correo y contraseña. El estado de la sesión se mantiene.
+- Tiempo Real: La lista de tareas se actualiza automáticamente cuando hay cambios en Firestore gracias al uso de `snapshots()` y `Flow`.
+- CRUD Completo: Se pueden crear, leer, actualizar y eliminar tareas.
+- Estado de Tarea: Se puede marcar una tarea como completada o pendiente.
+
+4. Notas de Implementación
+- Se asume que el archivo `google-services.json` ha sido añadido al proyecto.
+- Las reglas de seguridad de Firestore deben permitir lectura/escritura para usuarios autenticados.
+- Se ha utilizado Material Design 3 para los componentes de UI.

@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "607914658417",
+    "firebase_url": "https://innovacion-proyecto-default-rtdb.firebaseio.com",
+    "project_id": "innovacion-proyecto",
+    "storage_bucket": "innovacion-proyecto.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607914658417:android:b511519dd1c94ced90a9d0",
+        "android_client_info": {
+          "package_name": "com.delacruz.tecsup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArl10lhyi1v0rai67sUHr2fXp3FrccaSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607914658417:android:ba909cd37a4392be90a9d0",
+        "android_client_info": {
+          "package_name": "com.example.laboratorio16"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArl10lhyi1v0rai67sUHr2fXp3FrccaSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607914658417:android:d77013dcfd2bca2890a9d0",
+        "android_client_info": {
+          "package_name": "com.piero.lab11"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArl10lhyi1v0rai67sUHr2fXp3FrccaSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
